@@ -1,7 +1,8 @@
 # Добро пожаловать на репозиторий лучшего приложения для покупки автомобилей LuxuryCars!
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b772f610-3f78-48d3-9b63-9f0d95550eb2" width="700" height="700" />
+  <img src="https://github.com/user-attachments/assets/b772f610-3f78-48d3-9b63-9f0d95550eb2"
+       style="max-width:100%; width:700px; height:auto;"/>
 </p>
 
 ## В нашем приложении вы можете:
